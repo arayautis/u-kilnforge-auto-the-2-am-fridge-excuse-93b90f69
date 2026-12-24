@@ -10,7 +10,7 @@ gives at 2 AM when all the snacks are gone.
 
 ## The entry
 
-> Darto, at 2:47 my ice-maker demanded your last 3 pickled-plum onigiri, threatening microwave gossip.
+> Darto, at 2:47 the ice-maker blackmailed me: your last 3 pickled-plum onigiri, or microwave gossip.
 
 ## Run
 
